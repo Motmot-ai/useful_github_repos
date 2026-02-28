@@ -1,5 +1,7 @@
 # useful_github_repos
 
+https://github.com/geerlingguy/sbc-reviews
+
 https://github.com/realsenseai/librealsense/tree/master
 
 https://github.com/realsenseai/librealsense
