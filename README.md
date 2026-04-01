@@ -51,3 +51,9 @@ https://github.com/AlksSAV/Sonar-to-i2c-NMEA-
 https://github.com/RossHartley/angles
 
 https://github.com/UMich-CURLY-teaching/UMich-ROB-530-public
+
+---
+
+## Splatting Viewer
+
+https://superspl.at/editor
